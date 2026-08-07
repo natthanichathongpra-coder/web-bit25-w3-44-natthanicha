@@ -7,6 +7,17 @@
     <title>Document</title>
 </head>
 <body>
+    <div>
+        <div >
+            <h2 href="./index.php">GAME SHOP</a></h2>
+            <div class="d-flex w-25 justify-content-end">
+                <a  href="./index.php">Home</a>
+                <a  href="./game_type.php">Type</a>
+                <a  href="./add_game.php">Add</a>
+                <a href="./manage_game.php">Manage</a>
+            </div>
+        </div>
+    </div>
      <?php
     //แสดง error
 
@@ -34,12 +45,6 @@
         //ทดสอบตัวแปร
         // var_dump($sql);
     ?>
-     <div style="margin-bottom: 15px;">
-        <a href="index.php">
-            <button type="button" style="padding: 8px 15px; cursor: pointer;">Home</button>
-        </a>
-    </div>
-    
     <table border=1>
         <thead>
             <th>รหัส</th>
