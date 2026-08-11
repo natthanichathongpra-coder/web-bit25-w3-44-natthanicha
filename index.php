@@ -81,7 +81,7 @@
 
 
     <footer class="footer">
-    <div class="footer-content">
+    <div class="footer-content" style=" text-align:center; padding:20px;  background-color: #4a2e80; color: #e2d8f3;border-top: 3px solid #e63946;">
         <p>&copy; 2026 W3-44-NATTHANICHA. All Rights Reserved.</p>
         
     </div>
