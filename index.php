@@ -79,6 +79,12 @@
         ?>
     </table>
 
-    
+
+    <footer class="footer">
+    <div class="footer-content">
+        <p>&copy; 2026 W3-44-NATTHANICHA. All Rights Reserved.</p>
+        
+    </div>
+    </footer>
 </body>
 </html>
