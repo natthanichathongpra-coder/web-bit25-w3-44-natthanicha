@@ -47,6 +47,7 @@
         // var_dump($sql);
     ?>
 
+
     <table border=1>
         <thead>
             <th>รหัสเกม</th>

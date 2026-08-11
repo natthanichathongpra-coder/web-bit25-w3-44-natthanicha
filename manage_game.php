@@ -5,6 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <link rel="stylesheet" href="style.css">
     <title>Document</title>
+
+    <style>
+        td a {
+            display: inline-block;
+            padding: 6px 14px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            margin: 2px;
+        }
+
+        td a[href*="edit_game"] {
+            background-color: #4a2e80;
+            color: #ffffff;
+        }
+
+        td a[href*="edit_game"]:hover {
+            background-color: #36215f;
+        }
+
+        td a[href*="delete_game"] {
+            background-color: #e63946;
+            color: #ffffff;
+        }
+
+        td a[href*="delete_game"]:hover {
+            background-color: #c92a37;
+        }
+    </style>
+
 </head>
 <body>
     <div>
